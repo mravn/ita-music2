@@ -8,7 +8,7 @@ const server = express();
 server.use(express.static('frontend'));
 server.use(onEachRequest);
 server.get('/api/artist/:id', onGetArtistById);
-server.get('/api/albumsByReleaseDate', onGetAlbumsByReleaseDate);
+server.get('/api/albumsByRelease', onGetAlbumsByReleaseDate);
 server.get('/api/artist/:artist/albums', onGetAlbumsForArtist);
 server.get('/api/album/:album/tracks', onGetTracksForAlbum);
 server.get('/api/artist/:artist/tracks', onGetTracksForArtist);
